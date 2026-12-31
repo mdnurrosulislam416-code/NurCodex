@@ -1,5 +1,7 @@
-fastapi
-uvicorn[standard]
-python-multipart
-faster-whisper
-imageio-ffmpeg
+fastapi==0.128.0
+uvicorn[standard]==0.40.0
+python-multipart==0.0.21
+python-telegram-bot==22.8
+faster-whisper==1.2.1
+av==18.1.1
+imageio-ffmpeg==0.6.0
